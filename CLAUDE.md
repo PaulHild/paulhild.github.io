@@ -17,7 +17,7 @@ Plain static HTML/CSS/JS: no Jekyll, no build step (`.nojekyll`). See `README.md
 
 ## Common tasks
 
-- **Papers** are all in `index.html` (sections "Working Papers" and "Selected Work in Progress").
+- **Papers** are all in `index.html` (sections "Working Papers" and "Work in Progress").
   Copy an existing `<li class="paper">` block and give it unique ids (`id="x"`,
   `aria-controls="x-abs"`, `id="x-abs"`). Don't change existing ids: they are linked as `/#id` and
   via the old `/research/#id`. Use Paul's abstracts verbatim.
